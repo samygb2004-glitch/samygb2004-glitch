@@ -71,7 +71,7 @@ Soy estudiante apasionada por la resolución de problemas lógicos, la programac
 * 🎥 **YouTube en camino a los 1,000:** Ya somos **999 suscriptores** (¡a solo 1 de llegar a 1K!) creando videos educativos y de divulgación.
 * ♟️ **Ajedrez:** Jugadora activa (**1105 Elo**) y apasionada por analizar partidas históricas y patrones tácticos.
 * 🔬 **Ciencia Experimental:** Registro observaciones astronómicas y experimentos de muestreo biológico en mi bitácora científica.
-* 🎶 **Música e Idiomas:** Canto lírico autodidacta y estudio de idiomas (inglés nivel B2, ruso y francés básico).
+* 🎶 **Música e Idiomas:** Canto lírico autodidacta y estudio de idiomas (inglés nivel c1, ruso y francés básico).
 * 🥋 **Constancia y Movimiento:** Entrenamiento y acondicionamiento físico constante.
 
 
