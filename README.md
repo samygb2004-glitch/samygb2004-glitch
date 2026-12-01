@@ -84,18 +84,7 @@ Soy estudiante apasionada por la resolución de problemas lógicos, la programac
 </div>
 
 
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=samygb2004-glitch&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estadísticas de GitHub de Samara" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samygb2004-glitch&layout=compact&langs_count=6&theme=tokyonight" alt="Lenguajes más usados" />
-</div>
-<div align="left">
-  <a href="https://www.linkedin.com/in/anurag-vishwas-b21338237/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="LinkedIn logo" />
-  </a>
-  <a href="https://t.me/Anurag_rx" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg" width="52" height="40" alt="Telegram logo" />
-  </a>
-</div>
+
 
 ## 🛠 Languages and Tools
 
