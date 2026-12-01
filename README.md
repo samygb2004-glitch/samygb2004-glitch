@@ -1,16 +1,18 @@
 <div align="center">
-  <img src="./samara_github_banner.gif" alt="Banner de Samara" width="100%" />
-  <h1>¡Hola! Soy Samara 👋</h1>
-  <p><strong>Futura Ingeniera Mecatrónica | Desarrolladora en formación | Entusiasta de las Matemáticas y la Ciencia</strong></p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF80AB,50:EC407A,100:AD1457&height=165&section=header&text=%C2%A1Hola!%20Soy%20Samara&fontSize=38&fontColor=FFFFFF&animation=twinkling&desc=Futura%20Ingeniera%20Mecatr%C3%B3nica%20%7C%20Ciencia%20%26%20C%C3%B3digo&descAlign=50&descAlignY=72" alt="Banner de Samara" width="100%" />
+</div>
 
-  <p>
-    <a href="https://yaestoyprogramandoconvercell.vercel.app" target="_blank">
-      <img src="https://img.shields.io/badge/Web_Portfolio-FF69B4?style=for-the-badge&logo=vercel&logoColor=white" alt="Web Portfolio" />
-    </a>
-    <a href="https://github.com/samygb2004-glitch" target="_blank">
-      <img src="https://img.shields.io/badge/GitHub-samygb2004--glitch-E91E63?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-  </p>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1100&color=AD1457&background=FFE4EC00&center=true&vCenter=true&width=640&lines=Futura+Ingeniera+Mecatr%C3%B3nica+%26+Cient%C3%ADfica+%F0%9F%A4%96;Desarrolladora+Python+%26+Web+%F0%9F%92%BB;Matem%C3%A1ticas%2C+Rob%C3%B3tica+%26+Astronom%C3%ADa+%F0%9F%94%AC" alt="Texto animado de Samara" />
+</div>
+
+<div align="center">
+  <a href="https://yaestoyprogramandoconvercell.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Web_Portfolio-FF69B4?style=for-the-badge&logo=vercel&logoColor=white" alt="Web Portfolio" />
+  </a>
+  <a href="https://github.com/samygb2004-glitch" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-samygb2004--glitch-E91E63?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </div>
 
 ---
@@ -69,4 +71,8 @@ Soy estudiante apasionada por la resolución de problemas lógicos, la programac
 <div align="center">
   <img height="165em" src="https://github-readme-stats.vercel.app/api?username=samygb2004-glitch&show_icons=true&bg_color=ffe4ec&title_color=ad1457&text_color=4a1525&icon_color=e91e63&border_color=f8bbd0&include_all_commits=true&count_private=true" alt="Estadísticas de GitHub de Samara" />
   <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samygb2004-glitch&layout=compact&langs_count=6&bg_color=ffe4ec&title_color=ad1457&text_color=4a1525&border_color=f8bbd0" alt="Lenguajes más usados" />
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:AD1457,50:EC407A,100:FF80AB&height=110&section=footer" alt="Cierre rosa de Samara" width="100%" />
 </div>
