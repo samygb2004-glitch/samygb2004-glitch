@@ -1,4 +1,4 @@
-## Hi ther<!-- Hero Typing SVG -->
+## Hi there<!-- Hero Typing SVG -->
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com/?lines=Hey+There+👋,+I'm+Anurag;Always+Learning;Trying+to+do+Better!&center=true&width=500&height=45&speed=150&back_speed=50&delay=1" />
 </p>
@@ -18,28 +18,81 @@
 
 I'm a passionate college student pursuing a B.Tech in Computer Science and Engineering. Welcome to my GitHub profile! 🚀
 
-I enjoy exploring technology and bringing ideas to life. While I'm in the early stages of my journey, I'm enthusiastic about learning and growing in tech. I believe that every small step I take contributes to my future success.
+<div align="center">
+  <h1>¡Hola! Soy Samara 👋</h1>
+  <p><strong>Futura Ingeniera Mecatrónica | Desarrolladora en formación | Entusiasta de las Matemáticas y la Ciencia</strong></p>
 
-### ✨ My Interests
+  <p>
+    <a href="https://yaestoyprogramandoconvercell.vercel.app" target="_blank">
+      <img src="https://img.shields.io/badge/Web_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Web Portfolio" />
+    </a>
+    <a href="https://github.com/samygb2004-glitch" target="_blank">
+      <img src="https://img.shields.io/badge/GitHub-samygb2004--glitch-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+  </p>
+</div>
 
-I have a strong curiosity about various aspects of technology. Some of my interests include:
+---
 
-- 🐧 Exploring the Linux ecosystem and its endless possibilities.
-- 💻 Dabbling in Web Development to create functional and visually appealing websites.
-- 🤖 Delving into Artificial Intelligence and its potential to transform industries.
-- 🌐 Learning about Web3 and the decentralized future of the internet.
+### 👩‍💻 Sobre mí
 
-### 🚀 Tech I'm Familiar With
+Soy estudiante apasionada por la resolución de problemas lógicos, la programación, las matemáticas y la exploración científica. Mi meta es estudiar **Ingeniería Mecatrónica** y convertirme en científica, combinando el desarrollo de software con el diseño de sistemas físicos e inteligentes.
 
-I'm familiar with several programming languages:
+---
 
-1. **Python** - I enjoy its versatility and use it for various tasks. 🐍  
-2. **C/C++** - I am passionate about these languages and constantly strive to expand my knowledge. 🧑‍💻  
-3. **Java** - I appreciate its wide range of applications, especially in software development. ☕
+### 🚀 Proyectos Destacados
 
-I'm looking for opportunities to learn, collaborate, and grow. If you're working on exciting projects, have insights to share, or just want to connect, feel free to reach out to me.
+* **🍔 Prototipo Web para Negocio de Comida Rápida (Technovation Girls):** Aplicación web con sistema de pedidos y un simulador interactivo de chat y llamadas tipo WhatsApp.
+* **🌊 Dashboard Educativo: Islas Malvinas:** Panel interactivo bilingüe que integra datos climáticos, coordenadas GPS y visualización de embarcaciones impulsadas por energías limpias.
+* **🌱 Análisis Ambiental Independiente:** Proyecto de recolección y procesamiento de datos ambientales utilizando **Python** y **Excel**.
+* **🤖 Robótica Educativa:** Líder del área de desarrollo de software en un proyecto colaborativo de robótica educativa.
+* **🎮 Videojuego Educativo Ambiental (Concepto):** Diseño de mecánicas en Python inspiradas en Minecraft para incentivar la recolección de residuos en el mundo real.
 
-<!-- Social -->
+---
+
+### 🛠️ Tecnologías y Herramientas
+
+**Lenguajes y Lógica:**
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Scratch-4D97FF?style=flat-square&logo=scratch&logoColor=white" alt="Scratch" />
+</p>
+
+**Frameworks, Plataformas y Datos:**
+<p>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" alt="Railway" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white" alt="Excel" />
+</p>
+
+---
+
+### 🏆 Logros y Participación
+
+* 🥇 **Primer Puesto Académico:** Reconocimiento con mención de honor y diploma por excelencia estudiantil.
+* 💻 **Comunidades Tech:** Participante activa en **Technovation Girls** y en el **Club de Chicas Programadoras** (enfoque en programación e inteligencia artificial).
+* 📐 **Divulgación Matemática:** Ponente en ferias universitarias de matemáticas sobre ecuaciones lineales y figuras geométricas.
+
+---
+
+### 🧠 Más allá del código
+
+* ♟️ **Ajedrez:** Jugadora activa (1105 Elo) y estudiante de partidas históricas.
+* 🔬 **Ciencia Experimental:** Llevo una bitácora científica con observaciones astronómicas y muestreo biológico.
+* 🎶 **Música e Idiomas:** Canto lírico autodidacta; estudio inglés (B2), ruso y francés básico.
+* 🎥 **Creación de Contenido:** Creadora de videos educativos y de divulgación en YouTube (+500 suscriptores).
+
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=samygb2004-glitch&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estadísticas de GitHub de Samara" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samygb2004-glitch&layout=compact&langs_count=6&theme=tokyonight" alt="Lenguajes más usados" />
+</div>
 <div align="left">
   <a href="https://www.linkedin.com/in/anurag-vishwas-b21338237/" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="LinkedIn logo" />
