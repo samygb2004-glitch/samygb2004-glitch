@@ -1,6 +1,6 @@
 ## Hi there<!-- Hero Typing SVG -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Hey+There+👋,+I'm+Anurag;Always+Learning;Trying+to+do+Better!&center=true&width=500&height=45&speed=150&back_speed=50&delay=1" />
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Hey+There+👋,+I'm+Samara;Always+Learning;Trying+to+do+Better!&center=true&width=500&height=45&speed=150&back_speed=50&delay=1" />
 </p>
 
 
@@ -11,23 +11,16 @@
 </div>
 
 
-
-# Hey there! 👋
-
-## 💫 About Me
-
-I'm a passionate college student pursuing a B.Tech in Computer Science and Engineering. Welcome to my GitHub profile! 🚀
-
 <div align="center">
   <h1>¡Hola! Soy Samara 👋</h1>
   <p><strong>Futura Ingeniera Mecatrónica | Desarrolladora en formación | Entusiasta de las Matemáticas y la Ciencia</strong></p>
 
   <p>
     <a href="https://yaestoyprogramandoconvercell.vercel.app" target="_blank">
-      <img src="https://img.shields.io/badge/Web_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Web Portfolio" />
+      <img src="https://img.shields.io/badge/Web_Portfolio-FF69B4?style=for-the-badge&logo=vercel&logoColor=white" alt="Web Portfolio" />
     </a>
     <a href="https://github.com/samygb2004-glitch" target="_blank">
-      <img src="https://img.shields.io/badge/GitHub-samygb2004--glitch-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GitHub-samygb2004--glitch-E91E63?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
   </p>
 </div>
@@ -52,23 +45,16 @@ Soy estudiante apasionada por la resolución de problemas lógicos, la programac
 
 ### 🛠️ Tecnologías y Herramientas
 
-**Lenguajes y Lógica:**
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Scratch-4D97FF?style=flat-square&logo=scratch&logoColor=white" alt="Scratch" />
-</p>
-
-**Frameworks, Plataformas y Datos:**
-<p>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" alt="Railway" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/Python-F48FB1?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F06292?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-EC407A?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-D81B60?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Scratch-FF80AB?style=flat-square&logo=scratch&logoColor=white" alt="Scratch" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4081?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Git-F50057?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Supabase-C51162?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Excel-AD1457?style=flat-square&logo=microsoft-excel&logoColor=white" alt="Excel" />
 </p>
 
 ---
@@ -87,6 +73,15 @@ Soy estudiante apasionada por la resolución de problemas lógicos, la programac
 * 🔬 **Ciencia Experimental:** Llevo una bitácora científica con observaciones astronómicas y muestreo biológico.
 * 🎶 **Música e Idiomas:** Canto lírico autodidacta; estudio inglés (B2), ruso y francés básico.
 * 🎥 **Creación de Contenido:** Creadora de videos educativos y de divulgación en YouTube (+500 suscriptores).
+
+---
+
+### 📊 Estadísticas en GitHub
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=samygb2004-glitch&show_icons=true&bg_color=ffe4ec&title_color=ad1457&text_color=4a1525&icon_color=e91e63&border_color=f8bbd0&include_all_commits=true&count_private=true" alt="Estadísticas de GitHub de Samara" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samygb2004-glitch&layout=compact&langs_count=6&bg_color=ffe4ec&title_color=ad1457&text_color=4a1525&border_color=f8bbd0" alt="Lenguajes más usados" />
+</div>
 
 
 <div align="center">
