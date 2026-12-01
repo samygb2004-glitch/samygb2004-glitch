@@ -74,11 +74,4 @@ Soy estudiante apasionada por la resolución de problemas lógicos, la programac
 * 🎶 **Música e Idiomas:** Canto lírico autodidacta y estudio de idiomas (inglés nivel B2, ruso y francés básico).
 * 🥋 **Constancia y Movimiento:** Entrenamiento y acondicionamiento físico constante.
 
----
 
-### 📊 Estadísticas en GitHub
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=samygb2004-glitch&show_icons=true&bg_color=ffe4ec&title_color=ad1457&text_color=4a1525&icon_color=e91e63&border_color=f8bbd0&include_all_commits=true&count_private=true" alt="Estadísticas de GitHub de Samara" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samygb2004-glitch&layout=compact&langs_count=6&bg_color=ffe4ec&title_color=ad1457&text_color=4a1525&border_color=f8bbd0" alt="Lenguajes más usados" />
-</div>
